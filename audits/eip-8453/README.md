@@ -40,3 +40,14 @@ See [production gates](./PRODUCTION-GATES.md). All gates are fail-closed. A miss
 ## Current disposition
 
 **AUDIT FRAMEWORK CREATED; EXECUTION AND PRODUCTION AUTHORIZATION PENDING.** No implementation or production deployment is authorized by this package.
+
+## Audit execution results
+
+- [Consolidated audit report](./AUDIT-REPORT.md)
+- [GAHSE audit result](./GAHSE/AUDIT-RESULT.md)
+- [HSDS audit result](./HSDS/AUDIT-RESULT.md)
+- [ZDAVINCIE audit result](./ZDAVINCIE/AUDIT-RESULT.md)
+- [IVPA audit result](./IVPA/AUDIT-RESULT.md)
+- [Evidence register](./EVIDENCE-REGISTER.md)
+
+**Overall disposition: NOT ACCEPTED; production authorization withheld.**
