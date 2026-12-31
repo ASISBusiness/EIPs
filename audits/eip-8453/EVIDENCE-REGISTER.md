@@ -36,7 +36,7 @@ Add rows using the following fields:
 | EV-010 | Referenced consensus-spec branch lookup | OBSERVED | `ethereum/consensus-specs/tree/decoupled-consensus/specs/_features/dc` | GitHub returned 404; authoritative intended commit unknown |
 | EV-011 | Four-protocol audit report | VERIFIED | `audits/eip-8453/AUDIT-REPORT.md` | Published on this audit branch |
 | EV-012 | Workflow-run lookup for final audit branch head | OBSERVED | `ASISBusiness/EIPs`, head `32d6be99e0fdeb6304b9a58bafbfe44a4fa0b5d8`, event `pull_request` | Returned no workflow runs; CI not verified |
-| EV-013 | Final audit branch comparison | VERIFIED | `master` `018e9a2c37f8cfd04e8a3db5da4889d8758726a4` vs branch head `32d6be99e0fdeb6304b9a58bafbfe44a4fa0b5d8` | 12 commits ahead, 0 behind, 12 files added, 0 deleted |
+| EV-013 | Final audit branch comparison | VERIFIED | `master` `018e9a2c37f8cfd04e8a3db5da4889d8758726a4` vs current PR head (see PR #2) | 12 files added, 0 deleted; commit count changes as audit records are appended |
 | EV-014 | Structural review of audit Markdown | OBSERVED | All 12 Markdown files retrieved from the audit branch | Headings/fences/tabs and relative-link targets reviewed; full repository CI not run |
 
 ## Outstanding evidence
